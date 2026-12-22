@@ -1,5 +1,9 @@
 # 長輩慢旅行規劃助理｜數位員工 Skill（AI 劇場 F41）
 
+**長輩旅遊行程 AI：照體力排慢行程，剔除不適合輪椅的景點。**
+
+*AI slow-travel planner for older people: plans by stamina and removes places that do not suit a wheelchair. It never books or pays without consent. (UI and sample data in Traditional Chinese.)*
+
 > **先有雞還是先有蛋？先有 demo，還是先有劇場？**
 > 我們先拍了 AI 劇場 F41《欠了五十年的蜜月》，再把片裡的 AI 員工，做成你自己的 AI 可以裝上的 Skill。
 
